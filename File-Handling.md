@@ -1,4 +1,4 @@
-# Writing an InputStream into a File
+### Writing an `InputStream` into a `File`
 
 ```
 FileOutputStream fileOutputStream = new FileOutputStream(new File("absolutePath"));
